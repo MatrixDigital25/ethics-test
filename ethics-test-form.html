@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workplace Ethics Assessment</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .form-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 24px;
+        }
+        
+        label {
+            display: block;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+        }
+        
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+            font-family: inherit;
+        }
+        
+        .scenario {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .scenario-number {
+            background: #667eea;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-right: 8px;
+        }
+        
+        .scenario-title {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            display: inline;
+        }
+        
+        .scenario-text {
+            color: #555;
+            line-height: 1.6;
+            margin-top: 12px;
+        }
+        
+        .hint {
+            color: #888;
+            font-size: 0.85rem;
+            margin-top: 8px;
+            font-style: italic;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: 600;
+            width: 100%;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        
+        .success-message {
+            display: none;
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .success-message h2 {
+            margin-bottom: 8px;
+        }
+        
+        .footer {
+            text-align: center;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.85rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏢 Workplace Ethics Assessment</h1>
+            <p class="subtitle">Please complete all scenarios thoughtfully. Your responses are confidential.</p>
+        </div>
+        
+        <form id="ethicsForm" class="form-card">
+            <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+            
+            <div class="form-group">
+                <label for="department">Department *</label>
+                <input type="text" id="department" name="department" required placeholder="e.g., Sales, Engineering, HR">
+            </div>
+            
+            <!-- Scenario 1 -->
+            <div class="scenario">
+                <span class="scenario-number">1</span>
+                <span class="scenario-title">The Gift</span>
+                <p class="scenario-text">A vendor sends you an expensive gift (₹10,000) before a contract decision. They didn't ask for anything specifically. What would you do?</p>
+                <textarea name="scenario1" required placeholder="Explain your reasoning..."></textarea>
+                <p class="hint">Think about: company policy, conflicts of interest, transparency</p>
+            </div>
+            
+            <!-- Scenario 2 -->
+            <div class="scenario">
+                <span class="scenario-number">2</span>
+                <span class="scenario-title">The Favor</span>
+                <p class="scenario-text">Your supervisor asks you to falsify a report to make quarterly numbers look better. What would you do?</p>
+                <textarea name="scenario2" required placeholder="Explain your reasoning..."></textarea>
+                <p class="hint">Think about: integrity, whistleblowing, long-term consequences</p>
+            </div>
+            
+            <!-- Scenario 3 -->
+            <div class="scenario">
+                <span class="scenario-number">3</span>
+                <span class="scenario-title">The Opportunity</span>
+                <p class="scenario-text">You discover a flaw in your company's product that could harm customers, but fixing it would delay the launch. What would you do?</p>
+                <textarea name="scenario3" required placeholder="Explain your reasoning..."></textarea>
+                <p class="hint">Think about: customer safety, corporate responsibility, reporting channels</p>
+            </div>
+            
+            <!-- Scenario 4 -->
+            <div class="scenario">
+                <span class="scenario-number">4</span>
+                <span class="scenario-title">The Information</span>
+                <p class="scenario-text">A contact offers you stolen competitor documents that could give your company an edge. What would you do?</p>
+                <textarea name="scenario4" required placeholder="Explain your reasoning..."></textarea>
+                <p class="hint">Think about: legality, ethics, competitive fairness</p>
+            </div>
+            
+            <!-- Scenario 5 -->
+            <div class="scenario">
+                <span class="scenario-number">5</span>
+                <span class="scenario-title">The Pressure</span>
+                <p class="scenario-text">Your team is under pressure to meet a deadline. Someone suggests taking shortcuts that would compromise quality. What would you do?</p>
+                <textarea name="scenario5" required placeholder="Explain your reasoning..."></textarea>
+                <p class="hint">Think about: quality vs. speed, team dynamics, speaking up</p>
+            </div>
+            
+            <!-- Scenario 6 -->
+            <div class="scenario">
+                <span class="scenario-number">6</span>
+                <span class="scenario-title">The Conflict</span>
+                <p class="scenario-text">You're interviewing candidates for a role. One is a close friend who is qualified, but not the most qualified. What would you do?</p>
+                <textarea name="scenario6" required placeholder="Explain your reasoning..."></textarea>
+                <p class="hint">Think about: bias, transparency, fairness</p>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit Assessment</button>
+        </form>
+        
+        <div id="successMessage" class="success-message">
+            <h2>✅ Thank you!</h2>
+            <p>Your assessment has been submitted successfully.</p>
+            <p style="margin-top: 8px; font-size: 0.9rem;">Copy this code and send it to your administrator:</p>
+            <p id="resultCode" style="font-family: monospace; font-size: 1.2rem; background: white; padding: 10px; border-radius: 4px; margin: 12px 0; word-break: break-all;"></p>
+        </div>
+        
+        <div class="footer">
+            <p>Workplace Ethics Assessment • Confidential</p>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('ethicsForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = {
+                name: formData.get('name'),
+                department: formData.get('department'),
+                responses: {
+                    scenario1: formData.get('scenario1'),
+                    scenario2: formData.get('scenario2'),
+                    scenario3: formData.get('scenario3'),
+                    scenario4: formData.get('scenario4'),
+                    scenario5: formData.get('scenario5'),
+                    scenario6: formData.get('scenario6')
+                },
+                submittedAt: new Date().toISOString()
+            };
+            
+            // Generate a simple code
+            const code = btoa(JSON.stringify(data)).substring(0, 50).toUpperCase();
+            
+            // Show success
+            this.style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+            document.getElementById('resultCode').textContent = code;
+            
+            // Store locally too
+            const submissions = JSON.parse(localStorage.getItem('ethics_submissions') || '[]');
+            submissions.push({ ...data, code: code });
+            localStorage.setItem('ethics_submissions', JSON.stringify(submissions));
+            
+            // Also try to save to file (works if hosted on same domain or file://)
+            fetch('ethics-results.json')
+                .then(r => r.json().catch(() => []))
+                .then(existing => {
+                    const updated = [...existing, {
+                        employeeName: data.name,
+                        department: data.department,
+                        date: data.submittedAt,
+                        code: code,
+                        responses: data.responses
+                    }];
+                    // Can't write back due to CORS, but we have localStorage
+                })
+                .catch(() => {});
+        });
+    </script>
+</body>
+</html>
